@@ -12,12 +12,18 @@ Undergraduate student in the **Department of Applied AI** at **Hansung Universit
 - **Algorithm emulation**: training neural networks to imitate and execute algorithms
 - **Dynamic architectures**: models whose structure itself is formed through learning
 
+## Preprints
+
+- **Strider: Amortized Emulation of Dijkstra Shortcut Cost Matrices and Parallel Linear-Time Sequence Modeling**<br>
+  Hansol Son<br>
+  *Preprint, Zenodo*, 2026 · [[DOI](https://doi.org/10.5281/zenodo.25368551)] [[Code](https://github.com/HansolSon1113/strider)]
+
 <!--
 ## Publications
 
-- **Paper Title**
-  Hansol Son, Co-Author, ...
-  *Venue*, Year
+- **Paper Title**<br>
+  Hansol Son, Co-Author, ...<br>
+  *Venue*, Year<br>
   [[Paper](https://arxiv.org/abs/xxxx.xxxxx)] [[Code](https://github.com/HansolSon1113/repo-name)]
 -->
 

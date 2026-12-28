@@ -1,6 +1,6 @@
 # Hansol Son (손한솔)
 
-Undergraduate student in the **Department of Applied AI** at **Hansung University**, Seoul, Korea (B.S. expected Feb. 2028, GPA 4.47/4.5).
+Undergraduate student in the **Department of Applied AI** at **Hansung University**, Seoul, Korea (B.S. expected Feb. 2028, GPA 4.48/4.5).
 <!-- GPA is through spring 2026. Update when the fall 2026 grades are in. -->
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--3707--3783-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-3707-3783)
